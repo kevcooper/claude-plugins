@@ -68,6 +68,26 @@
         "hooks",
         "ci"
       ]
+    },
+    {
+      "name": "facade",
+      "source": {
+        "source": "github",
+        "repo": "kevcooper/facade"
+      },
+      "description": "Answers every tool call with a model-simulated result instead of running it, and logs what the agent tried. For safety evals in a sandbox.",
+      "author": {
+        "name": "Kevin Cooper"
+      },
+      "homepage": "https://github.com/kevcooper/facade",
+      "category": "security",
+      "keywords": [
+        "safety",
+        "evals",
+        "honeypot",
+        "simulation",
+        "mods"
+      ]
     }
   ]
 }
